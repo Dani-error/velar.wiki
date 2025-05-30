@@ -1,4 +1,4 @@
-# Usage
+## Dependency
 
 <details open>
   <summary><strong>Gradle (Kotlin DSL)</strong></summary>
