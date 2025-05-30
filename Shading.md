@@ -2,7 +2,6 @@
 
 To avoid conflicts when multiple plugins ship the same dependencies, **you must shade (and relocate)** the following packages into your plugin:
 
-- `net.kyori`
 - `io.papermc.lib`
 - `io.leangen.geantyref`
 - `io.github.retrooper`
@@ -25,7 +24,6 @@ plugins {
 
 tasks.shadowJar {
     // ... other config
-    relocate("net.kyori", "your.plugin.shaded.net.kyori")
     relocate("io.papermc.lib", "your.plugin.shaded.io.papermc.lib")
     relocate("io.leangen.geantyref", "your.plugin.shaded.io.leangen.geantyref")
     relocate("io.github.retrooper", "your.plugin.shaded.io.github.retrooper")
@@ -50,7 +48,6 @@ plugins {
 
 shadowJar {
     // ... other config
-    relocate 'net.kyori', 'your.plugin.shaded.net.kyori'
     relocate 'io.papermc.lib', 'your.plugin.shaded.io.papermc.lib'
     relocate 'io.leangen.geantyref', 'your.plugin.shaded.io.leangen.geantyref'
     relocate 'io.github.retrooper', 'your.plugin.shaded.io.github.retrooper'
@@ -81,10 +78,6 @@ shadowJar {
           </goals>
           <configuration>
             <relocations>
-              <relocation>
-                <pattern>net.kyori</pattern>
-                <shadedPattern>your.plugin.shaded.net.kyori</shadedPattern>
-              </relocation>
               <relocation>
                 <pattern>io.papermc.lib</pattern>
                 <shadedPattern>your.plugin.shaded.io.papermc.lib</shadedPattern>
