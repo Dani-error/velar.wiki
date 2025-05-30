@@ -4,8 +4,6 @@
   <img alt="Fallback logo image" src="https://raw.githubusercontent.com/Dani-error/velar/refs/heads/main/.github/assets/logo-dark.svg">
 </picture>
 
-> 🤖 Asynchronous, high-performance Minecraft NPC library for 1.8-1.21 servers built on Kotlin.
-
 **Features:**
 - Bukkit & forks support (including Folia) via ProtocolLib or PacketEvents
 - Skin loading (static & dynamic)
