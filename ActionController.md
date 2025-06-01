@@ -1,6 +1,6 @@
 # 🎮 NPCActionController
 
-[Interface Source](https://github.com/Dani-error/velar/blob/main/api/src/main/kotlin/dev/dani/velar/api/NPCActionController.kt)
+[Source Code](https://github.com/Dani-error/velar/blob/main/api/src/main/kotlin/dev/dani/velar/api/NPCActionController.kt)
 
 ---
 
