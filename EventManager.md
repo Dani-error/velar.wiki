@@ -65,3 +65,34 @@ eventManager.unregisterEventHandlerIf {
 3. Sorted by priority and executed unless the event is cancelled.
 4. Errors are logged if debug is enabled.
 
+---
+
+## 🔦 Events
+
+Velar provides some events to catch when certain actions are executed. Note that all events shown below are not platform specific. Event listeners must be registered into the event manager provided by the platform and not, for example, into the Bukkit event system.
+
+Event listeners can be called from any thread, so there is no guarantee that events happen on a specific thread (such as the main server thread). For example, if you need to access the Bukkit API, make sure that you manually execute the corresponding code on the main server thread.
+
+| Event Class Name  | Description                                                                                                                                       |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| AttackNPCEvent    | Fired when a player hits (attacks) a NPC                                                                                                          |
+| InteractNPCEvent  | Fired when the player interacts with a NPC. Note that due to Minecraft weirdness this event is always called for both player hands at the moment. |
+| ShowNPCEvent.Pre  | Fired before a NPC is spawned for a player. This event can be cancelled to prevent this action.                                                   |
+| ShowNPCEvent.Post | Fired after a NPC was successfully spawned to a player.                                                                                           |
+| HideNPCEvent.Pre  | Fired before a NPC is despawned for a player. This event can be cancelled to prevent this action.                                                 |
+| HideNPCEvent.Post | Fired after a NPC was successfully despawned for a player.                                                                                        |
+
+Velar added platform-specific extensions for convenience, such as `NPCEvent.<platform>NPC()` or `PlayerNPCEvent.<platform>Player()` to get typed instances. For example, in Bukkit you can call `event.bukkitNPC()` or `event.bukkitPlayer()` and it'll return typed player/NPC objects.
+
+Example:
+```kotlin
+class AttackEventConsumer : NPCEventConsumer<AttackNPCEvent> {  
+    override fun handle(event: AttackNPCEvent) {
+        val npc = event.bukkitNPC()
+        val player = event.bukkitPlayer()
+ 
+        // handle event ...
+    }
+}
+```
+
