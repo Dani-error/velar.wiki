@@ -68,3 +68,6 @@ Once you've built the platform, you can begin spawning NPCs using:
 
 ```kotlin
 val npcBuilder = platform.newNPCBuilder()
+```
+
+> In depth [NPCs](NPC) docs.
