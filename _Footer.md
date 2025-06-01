@@ -1,0 +1,1 @@
+Anything unclear or inaccurate? Please let it know by creating an [issue](https://github.com/Dani-error/velar/issues/new).
