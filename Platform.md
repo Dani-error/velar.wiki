@@ -46,15 +46,15 @@ val platform = BukkitPlatform.bukkitNpcPlatformBuilder()
 
 | Method | Description | Wiki Page |
 |--------|-------------|-----------|
-| `logger(logger: PlatformLogger)` | Defines a custom logger for internal logging. | [PlatformLogger](PlatformLogger) |
-| `eventManager(eventManager: NPCEventManager)` | Custom event propagation logic. | [EventManager](EventManager) |
-| `npcTracker(npcTracker: NPCTracker)` | Tracks all created NPCs. | [NPCTracker](NPCTracker) |
-| `taskManager(taskManager: PlatformTaskManager)` | Schedules tasks (sync/async). | [TaskManager](TaskManager) |
-| `profileResolver(profileResolver: ProfileResolver)` | Resolves UUIDs and skin textures. | [ProfileResolver](ProfileResolver) |
-| `worldAccessor(worldAccessor: PlatformWorldAccessor)` | Resolve worlds by names or ids. | [WorldAccessor](WorldAccessor) |
-| `versionAccessor(versionAccessor: PlatformVersionAccessor)` | Gives version info and compatibility. | [VersionAccessor](VersionAccessor) |
-| `packetFactory(packetFactory: PlatformPacketAdapter)` | Handles packet sending. | [PacketAdapter](PacketAdapter) |
-| `actionController { ... }` | Enables default NPC behaviors like imitation. | [ActionController](ActionController) |
+| `logger(logger: PlatformLogger)` | Defines a custom logger for internal logging. | [PlatformLogger](./Platform%3A-PlatformLogger) |
+| `eventManager(eventManager: NPCEventManager)` | Custom event propagation logic. | [EventManager](./Platform%3A-EventManager) |
+| `npcTracker(npcTracker: NPCTracker)` | Tracks all created NPCs. | [NPCTracker](./Platform%3A-NPCTracker) |
+| `taskManager(taskManager: PlatformTaskManager)` | Schedules tasks (sync/async). | [TaskManager](./Platform%3A-TaskManager) |
+| `profileResolver(profileResolver: ProfileResolver)` | Resolves UUIDs and skin textures. | [ProfileResolver](./Platform%3A-ProfileResolver) |
+| `worldAccessor(worldAccessor: PlatformWorldAccessor)` | Resolve worlds by names or ids. | [WorldAccessor](./Platform%3A-WorldAccessor) |
+| `versionAccessor(versionAccessor: PlatformVersionAccessor)` | Gives version info and compatibility. | [VersionAccessor](./Platform%3A-VersionAccessor) |
+| `packetFactory(packetFactory: PlatformPacketAdapter)` | Handles packet sending. | [PacketAdapter](./Platform%3A-PacketAdapter) |
+| `actionController { ... }` | Enables default NPC behaviors like imitation. | [ActionController](./Platform%3A-ActionController) |
 
 ---
 
