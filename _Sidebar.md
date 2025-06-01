@@ -7,4 +7,3 @@
   * [NPC](./NPC)
   * [Examples](./Examples)
   * [Contributing](./Contributing)
-  * [Flags](./Flags)
