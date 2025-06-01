@@ -3,6 +3,18 @@ This page shows how to use the NPC API in real scenarios. These examples are foc
 
 ---
 
+## 🔌 Basic Bukkit Platform
+Creates a simple Bukkit platform, with default values.
+
+```kotlin
+val platform = BukkitPlatform.bukkitNpcPlatformBuilder()
+  .extension(this)
+  .actionController {  }
+  .build()
+```
+
+---
+
 ## 🎭 Basic NPC
 
 Creates a simple NPC and tracks it.
