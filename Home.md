@@ -10,4 +10,4 @@
 - Attributes, Equipment, Interaction, Action Controller
 - Kotlin DSL & type-safe API
 
-[Usage](Usage) | [Examples](Examples) | [Shading](Shading) | [Contributing](Contributing)
+[Usage](Usage) | [Platform](Platform) | [NPC](NPC) | [Examples](Examples) | [Shading](Shading) | [Contributing](Contributing)
