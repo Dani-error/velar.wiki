@@ -9,7 +9,7 @@
 `NPCActionController` is a **flag-based interface** responsible for managing behavior-specific features of an NPC, like how far it can spawn, whether its position should sync on spawn, and more.  
 It extends [`NPCFlaggedObject`](https://github.com/Dani-error/velar/blob/main/api/src/main/kotlin/dev/dani/velar/api/flag/flagged/NPCFlaggedObject.kt), meaning its logic is built using configurable flags.
 
-It can be created using its `Builder`, following a standard `NPCFlaggedBuilder` style.
+It can be created using its `Builder`, following a standard [`NPCFlaggedBuilder`](https://github.com/Dani-error/velar/blob/main/api/src/main/kotlin/dev/dani/velar/api/flag/flagged/NPCFlaggedBuilder.kt) style.
 
 ---
 
